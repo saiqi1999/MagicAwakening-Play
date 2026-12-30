@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <meta name="theme-color" content="#101b29" />
+    <title>魔力觉醒 · 魔法自动化工坊</title>
+    <link rel="icon" href="star.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preload" as="image" href="art/card.webp" />
+    <link rel="preload" as="image" href="art/atlas.webp" />
+  </head>
+  <body>
+    <div id="app">
+      <section id="desk">
+        <header id="top"></header>
+        <main id="stage" aria-label="可拖动的魔法生产画布">
+          <div class="stars"></div>
+          <div id="grid"></div>
+          <div id="sky"></div>
+          <div id="world">
+            <svg id="wires" width="1" height="1"></svg>
+            <div id="nodes"></div>
+            <svg id="guide" width="1" height="1"></svg>
+          </div>
+        </main>
+        <div id="context">
+          <button id="board" data-do="boards"></button><button id="goal" data-do="quest"></button>
+        </div>
+        <div id="connect" hidden></div>
+        <div id="bottom"></div>
+        <div id="pause" hidden>时间暂停</div>
+        <div id="veil" hidden></div>
+        <section id="drawer" role="dialog" aria-label="管理面板" hidden></section>
+      </section>
+      <aside id="lab" aria-label="工坊" hidden></aside>
+    </div>
+    <div id="toast" role="status"></div>
+    <input type="file" accept="application/json,.json" id="file" hidden />
+    <noscript>请启用 JavaScript，魔法工坊需要它来运行产线。</noscript>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
