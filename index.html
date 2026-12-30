@@ -6,7 +6,8 @@
     <meta name="theme-color" content="#101b29" />
     <title>魔力觉醒 · 魔法自动化工坊</title>
     <link rel="icon" href="star.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=2" />
+    <link rel="stylesheet" href="themes.css?v=2" />
     <link rel="preload" as="image" href="art/card.webp" />
     <link rel="preload" as="image" href="art/atlas.webp" />
   </head>
@@ -25,7 +26,8 @@
           </div>
         </main>
         <div id="context">
-          <button id="board" data-do="boards"></button><button id="goal" data-do="quest"></button>
+          <button id="board" data-do="boards"></button><button id="goal" data-do="quest"></button
+          ><button id="watch" hidden>聚焦战场</button>
         </div>
         <div id="connect" hidden></div>
         <div id="bottom"></div>
@@ -38,6 +40,6 @@
     <div id="toast" role="status"></div>
     <input type="file" accept="application/json,.json" id="file" hidden />
     <noscript>请启用 JavaScript，魔法工坊需要它来运行产线。</noscript>
-    <script type="module" src="./app.js"></script>
+    <script type="module" src="./app.js?v=2"></script>
   </body>
 </html>

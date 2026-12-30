@@ -797,8 +797,7 @@ button.gold {
   background: none !important;
 }
 .port i,
-.lvl,
-.worker {
+.lvl {
   width: 20px;
   height: 20px;
   display: block;
@@ -876,8 +875,7 @@ button.gold {
     transform: scale(2.3);
   }
 }
-.lvl,
-.worker {
+.lvl {
   position: absolute;
   color: #ffeaa7;
   width: 34px;
@@ -887,15 +885,6 @@ button.gold {
   right: -7px;
   top: -7px;
   border-radius: 50%;
-}
-.worker {
-  right: 12px;
-  top: 111px;
-  color: #b4fff7;
-  background: #123442;
-  border-color: #4bb9b2;
-  font-size: 13px;
-  line-height: 25px;
 }
 .income {
   pointer-events: none;
@@ -1044,8 +1033,7 @@ button.gold {
   margin-top: 2px;
 }
 .row > strong,
-.story strong,
-.hero strong {
+.story strong {
   font: 700 17px var(--serif);
 }
 .row.locked {
@@ -1150,50 +1138,8 @@ button.gold {
   font: bold 18px/1.6 var(--serif);
   color: var(--gold);
 }
-.hero {
-  border: 1px solid var(--edge);
-  border-radius: 8px;
-  background: #131f2c;
-  margin: 10px 0;
-  padding: 12px;
-}
 .personline {
   margin: 12px 0;
-}
-.gear {
-  display: flex;
-  gap: 4px;
-  flex-wrap: wrap;
-}
-.gear button {
-  flex: auto;
-  min-height: 33px;
-  font-size: 13px;
-  padding: 5px 8px;
-}
-.arena {
-  text-align: center;
-  padding: 14px;
-  background: radial-gradient(#57476f55, #0003);
-  border: 1px solid var(--edge);
-  border-radius: 10px;
-}
-.arena strong {
-  display: block;
-  font: 700 21px var(--serif);
-  margin: 9px;
-}
-.arena .track {
-  height: 13px;
-  margin-bottom: 7px;
-}
-.arena .track i {
-  background: linear-gradient(#ffd796, #b44938 50%, #703021);
-  box-shadow: 0 0 6px #ff7c5399;
-}
-#hit {
-  color: #90e3f7;
-  margin-top: 5px;
 }
 table {
   width: 100%;
